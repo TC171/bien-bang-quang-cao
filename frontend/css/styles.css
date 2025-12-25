@@ -1,0 +1,44 @@
+:root{
+  --red:#c62828;
+  --yellow:#ffb300;
+  --dark:#0b3d5a;
+  --bg:#f6f7f8;
+  --text:#1b2430;
+  --accent:#ffb300;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family:Inter,Roboto,system-ui,Arial,sans-serif;margin:0;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+.site-header{background:linear-gradient(90deg,var(--dark),#08334a);color:white;position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;gap:20px;padding:14px 0}
+.brand{font-weight:700;letter-spacing:1px;font-size:1.1rem}
+.brand .accent{color:var(--yellow);margin-left:6px}
+.nav{margin-left:20px;display:flex;gap:16px}
+.nav a{color:rgba(255,255,255,0.9);text-decoration:none;font-weight:600}
+.nav-toggle{display:none;background:transparent;border:0;color:white;font-size:1.4rem}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:700}
+.btn.primary{background:linear-gradient(90deg,var(--red),#b71c1c);color:white}
+.btn.cta{background:var(--yellow);color:var(--dark)}
+.btn.big{padding:14px 20px;font-size:1.05rem}
+.hero{padding:48px 0;background:linear-gradient(180deg,rgba(11,61,90,0.05),transparent)}
+.hero-inner{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center}
+.hero-content h1{font-size:2.1rem;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px}
+.hero-content .lead{color:#37474f;margin:0 0 18px}
+.hero-image{height:220px;background:linear-gradient(135deg,#e6e6e6,#cfcfcf);border-radius:8px;box-shadow:0 8px 20px rgba(11,61,90,0.08)}
+.section{padding:44px 0}
+.section-title{margin:0 0 18px;font-size:1.4rem}
+.cards{display:flex;gap:18px}
+.card{background:white;border-radius:8px;padding:18px;flex:1;box-shadow:0 6px 18px rgba(11,61,90,0.05);text-align:center}
+.card .icon{font-size:28px;margin-bottom:10px}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.project{background:white;border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(11,61,90,0.05);padding:12px}
+.project .thumb{height:140px;background:linear-gradient(180deg,#e9f0f4,#dfeff5);border-radius:6px;margin-bottom:10px}
+.contact-cta{background:linear-gradient(90deg,rgba(198,40,40,0.04),rgba(11,61,90,0.03));text-align:center;border-top:4px solid rgba(0,0,0,0.03)}
+.site-footer{padding:18px 0;font-size:0.95rem;color:#616161}
+
+@media (max-width:880px){
+  .hero-inner{grid-template-columns:1fr}
+  .nav{display:none}
+  .nav-toggle{display:block;margin-left:auto}
+}
